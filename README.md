@@ -1,8 +1,7 @@
 <h1 align="center">Abdullatif Alkhanbashi</h1>
 
 <p align="center">
-  <b>Result-Driven Software Engineer</b><br/>
-  Information Technology student at the Islamic University of Madinah, Saudi Arabia
+  <b>Result-Driven Software Engineer</b>
 </p>
 
 <p align="center">
