@@ -1,47 +1,44 @@
-<h1 align="center">Hi, I'm Abdullatif Alkhanbashi 👋</h1>
+<h1 align="center">Abdullatif Alkhanbashi</h1>
 
 <p align="center">
-  <b>Web Developer · IT Student · Builder of AI-powered tools</b><br/>
-  Information Technology student at the Islamic University of Madinah, based in Saudi Arabia.
+  <b>Software Engineer</b><br/>
+  Information Technology student at the Islamic University of Madinah, Saudi Arabia
 </p>
 
 <p align="center">
-  <a href="mailto:abdullatif.alkhanbashi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/abdullatif-alkhanbashi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:abdullatif.alkhanbashi@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="24" align="absmiddle" alt="Gmail"/>&nbsp; abdullatif.alkhanbashi@gmail.com</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/abdullatif-alkhanbashi/"><img src="https://skillicons.dev/icons?i=linkedin" height="24" align="absmiddle" alt="LinkedIn"/>&nbsp; LinkedIn</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/abdullatif_kh0"><img src="https://skillicons.dev/icons?i=x" height="24" align="absmiddle" alt="X"/>&nbsp; @abdullatif_kh0</a>
 </p>
 
----
+<br/>
 
-## About me
+## About
 
-- 🛠️ I build full-stack web applications, AI-integrated systems, and tools that solve real problems.
-- 🔐 I'm also interested in networking and security: TCP/IP, Wireshark, and network defense.
-- 🌱 I'm currently learning more about cloud and DevOps (AWS, Docker).
-- 🤝 I'm open to full-time roles, freelance work, remote work, and open-source collaboration.
-- 🌍 Languages: Arabic (native), English (professional working proficiency).
+I love solving problems. I have taken part in several hackathons, and what interests me most is finding the real problem first, then solving it with a great user experience.
 
-## Featured projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**MedVision**](https://github.com/Abdullatif-kh/medvision-) | AI-powered medical imaging platform that detects brain tumors, disc herniation, and breast cancer, and shows a confidence score for each result. Includes secure authentication. | PHP · MySQL · JavaScript · AI |
-| [**Tashlih Plus**](https://github.com/Abdullatif-kh/Tashlih-Plus) | Marketplace for used car parts that connects buyers with salvage yards across Saudi Arabia. Includes an auction system and full UML documentation. | HTML · CSS · JavaScript · UML |
-| [**Schedule Builder**](https://github.com/Abdullatif-kh/schedule-builder) | Builds every conflict-free university schedule using a backtracking algorithm. Students can filter by day and time and export a schedule as an image. | JavaScript · Algorithms |
-| [**Letter Honeycomb Game**](https://github.com/Abdullatif-kh/letter-honeycomb-game) | Bilingual team quiz game played on a honeycomb board, with dark and light themes, a mobile layout, and locally saved game state. | HTML5 · CSS3 · JavaScript |
+- I build full-stack applications and tools that solve real problems.
+- I am currently learning more about cloud and DevOps.
+- I am open to freelance work and open source collaboration.
 
 ## Tech stack
 
-<p>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,js,php,java,cpp,html,css,tailwind,mysql,sqlite&perline=10" alt="Languages and databases"/></a>
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,bash,vscode,pycharm,idea,latex&perline=10" alt="Cloud and tools"/></a>
-</p>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,php,js,html,css&perline=7" alt="Languages"/>
 
-**Networking and security:** TCP/IP · DNS and DHCP · Wireshark · Cisco Packet Tracer · Metasploit
+**Frameworks and databases**<br/>
+<img src="https://skillicons.dev/icons?i=tailwind,mysql,sqlite&perline=7" alt="Frameworks and databases"/>
 
-## GitHub stats
+**Cloud and DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,bash&perline=7" alt="Cloud and DevOps"/>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdullatif-kh&show_icons=true&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullatif-kh&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,idea,latex&perline=7" alt="Tools"/>
+
+**Networking and security**<br/>
+`TCP/IP` `DNS and DHCP` `Wireshark` `Cisco Packet Tracer` `Metasploit`
+
+**Practices**<br/>
+`Agile` `OOP` `UML modeling` `Requirements analysis`
