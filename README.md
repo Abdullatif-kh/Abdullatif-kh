@@ -10,7 +10,7 @@
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/abdullatif-alkhanbashi/"><img src="https://skillicons.dev/icons?i=linkedin" height="24" align="absmiddle" alt="LinkedIn"/>&nbsp; LinkedIn</a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/abdullatif_kh0"><img src="https://skillicons.dev/icons?i=x" height="24" align="absmiddle" alt="X"/>&nbsp; @abdullatif_kh0</a>
+  <a href="https://x.com/abdullatif_kh0"><img src="https://cdn.simpleicons.org/x/8b949e" height="22" align="absmiddle" alt="X"/>&nbsp; @abdullatif_kh0</a>
 </p>
 
 <br/>
