@@ -5,6 +5,8 @@
 </p>
 
 <p align="center">
+  <a href="https://abdullatifkh.com"><b>abdullatifkh.com</b></a>
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:abdullatif.alkhanbashi@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="24" align="absmiddle" alt="Gmail"/>&nbsp; abdullatif.alkhanbashi@gmail.com</a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/abdullatif-alkhanbashi/"><img src="https://skillicons.dev/icons?i=linkedin" height="24" align="absmiddle" alt="LinkedIn"/>&nbsp; LinkedIn</a>
