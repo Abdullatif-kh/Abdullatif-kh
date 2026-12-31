@@ -24,12 +24,10 @@ I build web and AI apps, and I like making complicated processes simple. My tool
 ## Projects
 
 <p align="center">
+  <a href="https://github.com/Abdullatif-kh/repart"><img src="assets/repart.webp" width="49%" alt="RePart, a marketplace for used car parts"/></a>
   <a href="https://github.com/Abdullatif-kh/voxa"><img src="assets/voxa.webp" width="49%" alt="Voxa, AI that helps doctors read medical scans"/></a>
   <a href="https://github.com/Abdullatif-kh/massvision"><img src="assets/massvision.webp" width="49%" alt="MassVision, a produce scale that recognises what you weigh"/></a>
-  <a href="https://github.com/Abdullatif-kh/repart"><img src="assets/repart.webp" width="49%" alt="RePart, a marketplace for used car parts"/></a>
   <a href="https://github.com/Abdullatif-kh/schedule-builder"><img src="assets/schedule-builder.webp" width="49%" alt="Schedule Builder, university timetables without conflicts"/></a>
-  <a href="https://github.com/Abdullatif-kh/hajj-kiosk"><img src="assets/hajj-kiosk.webp" width="49%" alt="Hajj Kiosk, booking Tawaf and Sa'ee on a touchscreen"/></a>
-  <a href="https://github.com/Abdullatif-kh/msa-evolution"><img src="assets/msa-evolution.webp" width="49%" alt="MSA Evolution, a 3D game that teaches genetic algorithms"/></a>
 </p>
 
 ## My website
